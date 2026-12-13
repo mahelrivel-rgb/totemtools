@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "totemtools",
+  "version": "${version}",
+  "name": "Totem Tools",
+  "description": "AutoTotem, Storage Finder and Fullbright with a custom GUI.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.totemtools.TotemToolsClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
